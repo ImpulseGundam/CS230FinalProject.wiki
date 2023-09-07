@@ -1,1 +1,71 @@
-Welcome to the CS230FinalProject wiki!
+# Business Plan
+## Company Name
+
+## Long-Term Vision Statement
+* Goals?
+* Inspiration? (class, job, need?)
+* Purpose, values, and mission?
+
+## External opportunities that exist
+* co-marketing?
+* funding opportunities
+* co-development possibilities
+* conferences, trade meetings, etc.
+* giveaways, hackathons, promotional deals, etc.
+
+## Teams
+* individual pictures and biographies
+* discuss strengths
+## Strategy for 3-5 years
+* key milestones/checkpoints described by OKR
+* how to measure success metrics/measurables of EACH OKR
+## Slogan
+* 6 words or less
+
+# Cultural Policy
+## Core Values
+* How do you want to be thought of?
+## Motivation
+* Give understanding of desired company culture by answering:
+* What do you love?
+* What do you fear?
+## Summary
+* 6 words or less company culture (list)
+
+# Ethics Policy (500 words minimum)
+## Core Items (Policies)
+* enumerate core items
+* give details and meaning per policy
+## Board Members
+* list 3 real people
+* individual biographies
+* why chosen
+
+# Experimentation and Priorities
+## Experimentation (Restate Strategy)
+* express in detail how to cheaply prototype to use in experiments
+* tell what tools
+* tell how can you involve potential customers in experiments
+* implement measurables
+> The experiments are directly related to your OKRs with measurables you specified for your company. 
+
+> So suppose you had an OKR w/ measurable that says you have user acceptance rate of 90% 
+> A potential experiment would be
+> The generation of a usability study where 300 users of your product with a distribution over your customer demographics of (*****) and present the following questions
+> 1) on a ranking of 1-10(1 worst to 10 the best) how do you rate this product/ service overall
+> 2) would you recommend this product to others - yes / no
+> 3) please rank the X feature of the product/service (1 worst to 10 the best) 
+> AND SO On (this is not a completed example so teams do not simply copy and paste --you need to investigate viable OKR experiments and design your own!!!)
+> Then will analyze data for user acceptance rate based on questionnaire answers
+> Another experiment might involve experts observing users using the product/service and ranking use.  Specifically evaluate (BUT GIVE detailed example):
+>  1) Determine whether testers can complete tasks successfully and independently.
+>  2) Assess their performance and mental state as they try to complete tasks, to see how well your design works. 
+>  3) See how much users enjoy using it. 
+>  4) Identify problems and their severity.
+>  
+> From https://www.interaction-design.org/literature/topics/usability-testing
+> Hopefully the above gives you some idea about experimentation for OKRs.  For each kind of OKR measurable I suggest you do research and search the web for ideas on how to create experiments for them
+## Priorities (Experiment/Hypothesis)
+* which experiment/hypothesis you will test first
+# YouTube video
+* post URL here
