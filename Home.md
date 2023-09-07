@@ -16,9 +16,13 @@
 ## Teams
 * individual pictures and biographies
 > Jonathan Vadil
+
 > Neha Giri
+
 > Nico Palma
+
 > Thi Tuyet Ngan Le
+
 * discuss strengths
 ## Strategy for 3-5 years
 * key milestones/checkpoints described by OKR
