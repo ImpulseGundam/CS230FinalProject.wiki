@@ -54,8 +54,8 @@
 * tell what tools
 * tell how can you involve potential customers in experiments
 * implement measurables
-> The experiments are directly related to your OKRs with measurables you specified for your company. 
 
+> The experiments are directly related to your OKRs with measurables you specified for your company. 
 > So suppose you had an OKR w/ measurable that says you have user acceptance rate of 90% 
 > A potential experiment would be
 > The generation of a usability study where 300 users of your product with a distribution over your customer demographics of (*****) and present the following questions
@@ -72,6 +72,7 @@
 >  
 > From https://www.interaction-design.org/literature/topics/usability-testing
 > Hopefully the above gives you some idea about experimentation for OKRs.  For each kind of OKR measurable I suggest you do research and search the web for ideas on how to create experiments for them
+
 ## Priorities (Experiment/Hypothesis)
 * which experiment/hypothesis you will test first
 # YouTube video
