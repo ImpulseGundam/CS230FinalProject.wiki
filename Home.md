@@ -14,7 +14,7 @@
 * giveaways, hackathons, promotional deals, etc.
 
 ## Teams
-* individual pictures and biographies
+* individual pictures and biographies and list strengths
 > Jonathan Vadil
 
 > Neha Giri
@@ -23,7 +23,6 @@
 
 > Thi Tuyet Ngan Le
 
-* discuss strengths
 ## Strategy for 3-5 years
 * key milestones/checkpoints described by OKR
 * how to measure success metrics/measurables of EACH OKR
