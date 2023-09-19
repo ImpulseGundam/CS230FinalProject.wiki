@@ -31,13 +31,22 @@
 
 # Cultural Policy
 ## Core Values
-* How do you want to be thought of?
+* Providing genuine health care consultation remotely
+* Provide services to users at a low cost
+* Provides services at the users convenience
 ## Motivation
-* Give understanding of desired company culture by answering:
-* What do you love?
-* What do you fear?
+* Welcoming environment
+* Openness
+* Flexibility
+* Work Ethic
+* Mission/Common Goal
 ## Summary
-* 6 words or less company culture (list)
+* Openness
+* Flexibility
+* Work Ethic
+* Common Goal
+* Camaraderie
+* Enjoyment
 
 # Ethics Policy (500 words minimum)
 ## Core Items (Policies)
