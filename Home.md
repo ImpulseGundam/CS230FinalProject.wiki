@@ -15,8 +15,8 @@
 
 ## Teams
 * individual pictures and biographies and list strengths
-# Jonathan Vadil
-[[/images/JonathanVadilProPhoto.jpg]]
+### Jonathan Vadil
+![JonathanVadilProPhoto](https://github.com/ImpulseGundam/CS230FinalProject/assets/32116722/ed5afb71-7d54-475f-a278-d7562d3b4859)
 > Jonathan is a Filipino computer-scientist who grew up playing with computers in the South Bay. Currently working in IT, he accels at data processing and systems management.
 
 > Neha Giri
