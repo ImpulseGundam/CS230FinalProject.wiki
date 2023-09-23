@@ -15,7 +15,8 @@
 
 ## Teams
 * individual pictures and biographies and list strengths
-Jonathan Vadil
+> Jonathan Vadil
+
 > Jonathan is a Filipino computer-scientist who grew up playing with computers in the South Bay. Currently working in IT, he accels at data processing and systems management.
 
 > Neha Giri
