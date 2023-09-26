@@ -2,19 +2,12 @@
 ## Company Name
 
 ## Long-Term Vision Statement
-
-***
-[company name] wants to be able to present reliable and satisfactory healthcare from a distance. With a team of competent doctors and specialists, the company would like to provide a sufficient alternative to the standard, walk-in appointments. This idea had developed to increase the amount of people receiving medical consultation. Many people are unable to go get medical check-ups regularly due to having busy schedules or being at a long distance from the nearest hospital. There are also some who just feel uncomfortable going to the doctor’s office, so we intend on providing a positive experience to then encourage an in-person appointment. 
-
-The guiding questions are: “How do we provide dependable healthcare from a distance? How can we decrease the stigma that surrounds getting medical consultation, both digitally and in-person?” Our purposes and missions lie within those questions as the company serves as an opportunity to find those answers. We would like to have a competent team of doctors and other specialists. Utilizing the talented staff, [company name] wants to give a reliable stand-in if in-person visits are not possible for an individual.
+	[company name] wants to be able to present reliable and satisfactory healthcare from a distance. With a team of competent doctors and specialists, the company would like to provide a sufficient alternative to the standard, walk-in appointments. This idea had developed to increase the amount of people receiving medical consultation. Many people are unable to go get medical check-ups regularly due to having busy schedules or being at a long distance from the nearest hospital. There are also some who just feel uncomfortable going to the doctor’s office, so we intend on providing a positive experience to then encourage an in-person appointment. 
+	The guiding questions are: “How do we provide dependable healthcare from a distance? How can we decrease the stigma that surrounds getting medical consultation, both digitally and in-person?” Our purposes and missions lie within those questions as the company serves as an opportunity to find those answers. We would like to have a competent team of doctors and other specialists. Utilizing the talented staff, [company name] wants to give a reliable stand-in if in-person visits are not possible for an individual.
 
 
 ## External opportunities that exist
-* co-marketing?
-* funding opportunities
-* co-development possibilities
-* conferences, trade meetings, etc.
-* giveaways, hackathons, promotional deals, etc.
+Our best external opportunities lie within collaboration with established medical companies for both co-marketing and co-developmental purposes. Kaiser Permanente is the company that most people think of when it comes to the medical field. [company name] would like to seek collaboration with this company in order to establish a stronger foundation. Kaiser Permanente already has an online system, but we would either like to provide guidance from that section or give Kaiser the opportunity to connect with an entire company that focuses exclusively on long-distance medical support.
 
 ## Teams
 * individual pictures and biographies and list strengths
