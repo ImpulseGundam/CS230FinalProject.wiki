@@ -26,6 +26,9 @@
 ## Strategy for 3-5 years
 * key milestones/checkpoints described by OKR
 * how to measure success metrics/measurables of EACH OKR
+
+Case study of Teladoc Health, which is one of the leading telehealth companies. They offer doctors, therapists, and other healthcare providers access through video and phone consultations. What we can learn from Teladoc Health in terms of maximizing the startup’s potential for the future is to consider identifying specific areas where we can provide specialized services to stand out. We can also partner with other healthcare providers and other related parties to help our startup gain the trust and credibility of the customers. Based on that, we can make it easier to expand customer access. In addition, it is worth considering investing in the development of a user-friendly application and platform to enhance accessibility. Also, we have to ensure that our startup obeys all the customer data privacy and conveys to the customers how the company commits to their data privacy. Furthermore, collect customer feedback and use them to improve and drive the company.
+
 ## Slogan
 * 6 words or less
 
