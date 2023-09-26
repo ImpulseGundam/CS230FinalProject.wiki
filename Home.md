@@ -1,7 +1,6 @@
 # Business Plan
 ## VirtuaMed
 
-## Long-Term Vision Statement
 >	[company name] wants to be able to present reliable and satisfactory healthcare from a distance. With a team of competent doctors and specialists, the company would like to provide a sufficient alternative to the standard, walk-in appointments. This idea had developed to increase the amount of people receiving medical consultation. Many people are unable to go get medical check-ups regularly due to having busy schedules or being at a long distance from the nearest hospital. There are also some who just feel uncomfortable going to the doctor’s office, so we intend on providing a positive experience to then encourage an in-person appointment. 
 	The guiding questions are: “How do we provide dependable healthcare from a distance? How can we decrease the stigma that surrounds getting medical consultation, both digitally and in-person?” Our purposes and missions lie within those questions as the company serves as an opportunity to find those answers. We would like to have a competent team of doctors and other specialists. Utilizing the talented staff, [company name] wants to give a reliable stand-in if in-person visits are not possible for an individual.
 
@@ -29,8 +28,7 @@
 
 Case study of Teladoc Health, which is one of the leading telehealth companies. They offer doctors, therapists, and other healthcare providers access through video and phone consultations. What we can learn from Teladoc Health in terms of maximizing the startup’s potential for the future is to consider identifying specific areas where we can provide specialized services to stand out. We can also partner with other healthcare providers and other related parties to help our startup gain the trust and credibility of the customers. Based on that, we can make it easier to expand customer access. In addition, it is worth considering investing in the development of a user-friendly application and platform to enhance accessibility. Also, we have to ensure that our startup obeys all the customer data privacy and conveys to the customers how the company commits to their data privacy. Furthermore, collect customer feedback and use them to improve and drive the company.
 
-## Slogan
-* 6 words or less
+"Bringing Care Closer, Wherever you are"
 
 # Cultural Policy
 ## Core Values
