@@ -1,5 +1,5 @@
 # Business Plan
-## Company Name
+## VirtuaMed
 
 ## Long-Term Vision Statement
 >	[company name] wants to be able to present reliable and satisfactory healthcare from a distance. With a team of competent doctors and specialists, the company would like to provide a sufficient alternative to the standard, walk-in appointments. This idea had developed to increase the amount of people receiving medical consultation. Many people are unable to go get medical check-ups regularly due to having busy schedules or being at a long distance from the nearest hospital. There are also some who just feel uncomfortable going to the doctor’s office, so we intend on providing a positive experience to then encourage an in-person appointment. 
