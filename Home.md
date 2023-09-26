@@ -16,7 +16,6 @@
 > Jonathan is a Filipino computer-scientist who grew up playing with computers in the South Bay. Currently working in IT, he accels at data processing and systems management.
 
 ### Neha Giri
-![Project Profile](https://github.com/ImpulseGundam/CS230FinalProject/assets/144156633/89de1dfe-a5a5-46d2-a913-26975282fb42)
 > Neha Giri is a computer science student at California State University, East Bay. She was born in Nepal, but raised in the Bay Area. She intends on using her studies to pursue a career within UX/UI development.
 
 > Nico Palma
