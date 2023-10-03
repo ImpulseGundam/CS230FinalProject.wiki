@@ -57,6 +57,8 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 * list 3 real people
 * individual biographies
 * why chosen
+> **Lisa Arellanes** is the Vice President in the National Clinical Services Group at Kaiser Permanente. Her role is developing telehealth capabilities and strategy. She would be an asset to the Board, as she has prior experience developing telehealth strategies.
+> **Diane Comer** is the Chief Information and Technology Officer at Kaiser Permanente. She has experience implementing technology and business solutions, therefore can help the Board hit the ground running. Most importantly, provide insightful ethics perspectives.
 
 # Experimentation and Priorities
 ## Experimentation (Restate Strategy)
