@@ -64,6 +64,9 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 ## Diane Comer
 > **Diane Comer** is the Chief Information and Technology Officer at Kaiser Permanente. She has experience implementing technology and business solutions, therefore can help the Board hit the ground running. Most importantly, provide insightful ethics perspectives.
 
+## Renee Kinman, M.D., Ph.D
+> **Renee Kinman** is board certified in Pediatrics and Pediatric Endocrinology. She has a history of grassroot efforts and community outreach, providing the insight of the customers perspective.
+
 # Experimentation and Priorities
 ## Experimentation (Restate Strategy)
 * express in detail how to cheaply prototype to use in experiments
