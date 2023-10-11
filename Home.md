@@ -32,15 +32,9 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 
 # Cultural Policy
 ## Core Values
-* Providing genuine health care consultation remotely
-* Provide services to users at a low cost
-* Provides services at the users convenience
+>	VirtuaMed wants to be perceived as a dependable method to receive professional medical consultation. Our core values lie within how we can provide the best virtual services to our medical patients. One of the main parts of having this be possible is by providing quality consultation done by our medical experts. Quality is something that we will hold in high regard for both the staff and work produced. We also want to be able to provide our services at a reasonable cost, meaning it would typically be lower in cost than most medical practices the general public are familiar with. As much as our team would like for the services to be completely free, there are a lot of financial aspects that must be considered. With our main system being digital, we also want to provide our services at the convenience of our patients. This is a value that we hold in high regard because the inconveniences of in-person appointments is what we want to be able to solve with our virtual system. 
 ## Motivation
-* Welcoming environment
-* Openness
-* Flexibility
-* Work Ethic
-* Mission/Common Goal
+>	VirtuaMed desires for the company to be a welcoming environment that encourages inspiring work and ideas. This sense of a welcoming environment is heavily supported by the foundation of having a very open-minded board. We want to hold no prejudice among our own staff members and when we provide our services to the general public. Flexibility is something that the company also wanted to strive for because being unable to adapt to changes and advancements can prove difficult for the company to prosper. This company would also require a strong work ethic from the staff since medical matters require an abundance of effort to be practiced properly. It is easier for our staff to be able to keep this motivation in their work if the entire team understands the common goals and main mission that we want VirtuaMed to accomplish. Our only fear lies within any of the main foundations of our company culture being broken. 
 ## Summary
 * Openness
 * Flexibility
