@@ -18,7 +18,9 @@
 ![Project Profile (1)](https://github.com/ImpulseGundam/CS230FinalProject/assets/144156633/ae42e673-e507-4e25-9df4-36603148bfc7)
 > Neha Giri is a computer science student at California State University, East Bay. She was born in Nepal, but raised in the Bay Area. She intends on using her studies to pursue a career within UX/UI development.
 
-> Nico Palma
+### Nico Palma
+![3B412BDA-7F78-4214-AF59-B25D7E096710 (5)](https://github.com/ImpulseGundam/CS230FinalProject/assets/144156392/f453496f-10db-4636-a45f-1667abef7abc)
+> Nico Palma is studying Computer Science at CAL State East Bay. Though he was born in the U.S., he spent part of his childhood in the Philippines. Eventually, he made his way back to the States to dive into the world of I.T.
 
 > Thi Tuyet Ngan Le
 
