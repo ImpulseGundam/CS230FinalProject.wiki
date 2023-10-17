@@ -6,7 +6,7 @@
 
 
 ## External opportunities that exist
->	Our best external opportunities lie within collaboration with established medical companies for both co-marketing and co-developmental purposes. Kaiser Permanente is the company that most people think of when it comes to the medical field. [company name] would like to seek collaboration with this company in order to establish a stronger foundation. Kaiser Permanente already has an online system, but we would either like to provide guidance from that section or give Kaiser the opportunity to connect with an entire company that focuses exclusively on long-distance medical support.
+>	Our best external opportunities lie within collaboration with established medical companies for both co-marketing and co-developmental purposes. Kaiser Permanente is the company that most people think of when it comes to the medical field. VirtuaMed would like to seek collaboration with this company in order to establish a stronger foundation. Kaiser Permanente already has an online system, but we would either like to provide guidance from that section or give Kaiser the opportunity to connect with an entire company that focuses exclusively on long-distance medical support.
 
 ## Teams
 * individual pictures and biographies and list strengths
