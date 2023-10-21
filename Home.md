@@ -23,7 +23,6 @@
 > Nico Palma is studying Computer Science at CAL State East Bay. Though he was born in the U.S., he spent part of his childhood in the Philippines. Eventually, he made his way back to the States to dive into the world of I.T.
 
 ### Thi Tuyet Ngan Le
-![IMG_5528](https://github.com/ImpulseGundam/CS230FinalProject/assets/100643202/b08c86fa-0c76-443e-963f-89b22ff81ce6)
 > Ngan is a Computer Science student at California State University, East Bay, with a strong passion for Software Engineering. Originally from Vietnam, she has embraced the opportunity to pursue her studies in the U.S. She is dedicated to advancing her skills and knowledge in the field of computer science.
 
 ## Strategy for 3-5 years
