@@ -44,6 +44,7 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 * Camaraderie
 * Enjoyment
 
+#Board Members
 ## Lisa Arellanes
 > **Lisa Arellanes** is the Vice President in the National Clinical Services Group at Kaiser Permanente. Her role is developing telehealth capabilities and strategy. She would be an asset to the Board, as she has prior experience developing telehealth strategies.
 
