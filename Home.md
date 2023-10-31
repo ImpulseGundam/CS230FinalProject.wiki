@@ -8,8 +8,7 @@
 ## External opportunities that exist
 >	Our best external opportunities lie within collaboration with established medical companies for both co-marketing and co-developmental purposes. Kaiser Permanente is the company that most people think of when it comes to the medical field. VirtuaMed would like to seek collaboration with this company in order to establish a stronger foundation. Kaiser Permanente already has an online system, but we would either like to provide guidance from that section or give Kaiser the opportunity to connect with an entire company that focuses exclusively on long-distance medical support.
 
-## Teams
-* individual pictures and biographies and list strengths
+## Our Team
 ### Jonathan Vadil
 ![JonathanVadilProPhoto](https://github.com/ImpulseGundam/CS230FinalProject/assets/32116722/ed5afb71-7d54-475f-a278-d7562d3b4859)
 > Jonathan is a Filipino computer-scientist who grew up playing with computers in the South Bay. Currently working in IT, he accels at data processing and systems management.
@@ -27,9 +26,6 @@
 > Ngan is a Computer Science student at California State University, East Bay, with a strong passion for Software Engineering. Originally from Vietnam, she has embraced the opportunity to pursue her studies in the U.S. She is dedicated to advancing her skills and knowledge in the field of computer science.
 
 ## Strategy for 3-5 years
-* key milestones/checkpoints described by OKR
-* how to measure success metrics/measurables of EACH OKR
-
 Case study of Teladoc Health, which is one of the leading telehealth companies. They offer doctors, therapists, and other healthcare providers access through video and phone consultations. What we can learn from Teladoc Health in terms of maximizing the startup’s potential for the future is to consider identifying specific areas where we can provide specialized services to stand out. We can also partner with other healthcare providers and other related parties to help our startup gain the trust and credibility of the customers. Based on that, we can make it easier to expand customer access. In addition, it is worth considering investing in the development of a user-friendly application and platform to enhance accessibility. Also, we have to ensure that our startup obeys all the customer data privacy and conveys to the customers how the company commits to their data privacy. Furthermore, collect customer feedback and use them to improve and drive the company.
 
 "Bringing Care Closer, Wherever you are"
@@ -38,7 +34,8 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 ## Core Values
 >	VirtuaMed wants to be perceived as a dependable method to receive professional medical consultation. Our core values lie within how we can provide the best virtual services to our medical patients. One of the main parts of having this be possible is by providing quality consultation done by our medical experts. Quality is something that we will hold in high regard for both the staff and work produced. We also want to be able to provide our services at a reasonable cost, meaning it would typically be lower in cost than most medical practices the general public are familiar with. As much as our team would like for the services to be completely free, there are a lot of financial aspects that must be considered. With our main system being digital, we also want to provide our services at the convenience of our patients. This is a value that we hold in high regard because the inconveniences of in-person appointments is what we want to be able to solve with our virtual system. 
 ## Motivation
->	VirtuaMed desires for the company to be a welcoming environment that encourages inspiring work and ideas. This sense of a welcoming environment is heavily supported by the foundation of having a very open-minded board. We want to hold no prejudice among our own staff members and when we provide our services to the general public. Flexibility is something that the company also wanted to strive for because being unable to adapt to changes and advancements can prove difficult for the company to prosper. This company would also require a strong work ethic from the staff since medical matters require an abundance of effort to be practiced properly. It is easier for our staff to be able to keep this motivation in their work if the entire team understands the common goals and main mission that we want VirtuaMed to accomplish. Our only fear lies within any of the main foundations of our company culture being broken. 
+>	VirtuaMed desires for the company to be a welcoming environment that encourages inspiring work and ideas. This sense of a welcoming environment is heavily supported by the foundation of having a very open-minded board. We want to hold no prejudice among our own staff members and when we provide our services to the general public. Flexibility is something that the company also wanted to strive for because being unable to adapt to changes and advancements can prove difficult for the company to prosper. This company would also require a strong work ethic from the staff since medical matters require an abundance of effort to be practiced properly. It is easier for our staff to be able to keep this motivation in their work if the entire team understands the common goals and main mission that we want VirtuaMed to accomplish. Our only fear lies within any of the main foundations of our company culture being broken.
+
 ## Summary
 * Openness
 * Flexibility
@@ -46,15 +43,6 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 * Common Goal
 * Camaraderie
 * Enjoyment
-
-# Ethics Policy (500 words minimum)
-## Core Items (Policies)
-* enumerate core items
-* give details and meaning per policy
-## Board Members
-* list 3 real people
-* individual biographies
-* why chosen
 
 ## Lisa Arellanes
 > **Lisa Arellanes** is the Vice President in the National Clinical Services Group at Kaiser Permanente. Her role is developing telehealth capabilities and strategy. She would be an asset to the Board, as she has prior experience developing telehealth strategies.
@@ -66,12 +54,6 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 > **Renee Kinman** is board certified in Pediatrics and Pediatric Endocrinology. She has a history of grassroot efforts and community outreach, providing the insight of the customers perspective.
 
 # Experimentation and Priorities
-## Experimentation (Restate Strategy)
-* express in detail how to cheaply prototype to use in experiments
-* tell what tools
-* tell how can you involve potential customers in experiments
-* implement measurables
-
 > The experiments are directly related to your OKRs with measurables you specified for your company. 
 > So suppose you had an OKR w/ measurable that says you have user acceptance rate of 90% 
 > A potential experiment would be
