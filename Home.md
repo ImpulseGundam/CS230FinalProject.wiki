@@ -5,7 +5,7 @@
 	The guiding questions are: “How do we provide dependable healthcare from a distance? How can we decrease the stigma that surrounds getting medical consultation, both digitally and in-person?” Our purposes and missions lie within those questions as the company serves as an opportunity to find those answers. We would like to have a competent team of doctors and other specialists. Utilizing the talented staff, VirtuaMed wants to give a reliable stand-in if in-person visits are not possible for an individual.
 
 
-## External opportunities that exist
+## External Opportunities
 >	Our best external opportunities lie within collaboration with established medical companies for both co-marketing and co-developmental purposes. Kaiser Permanente is the company that most people think of when it comes to the medical field. VirtuaMed would like to seek collaboration with this company in order to establish a stronger foundation. Kaiser Permanente already has an online system, but we would either like to provide guidance from that section or give Kaiser the opportunity to connect with an entire company that focuses exclusively on long-distance medical support.
 
 ## Our Team
