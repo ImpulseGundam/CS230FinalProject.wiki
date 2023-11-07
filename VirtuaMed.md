@@ -52,24 +52,24 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 ## Renee Kinman, M.D., Ph.D
 > **Renee Kinman** is board certified in Pediatrics and Pediatric Endocrinology. She has a history of grassroot efforts and community outreach, providing the insight of the customers perspective.
 
+## Alex Chen
+> **Alex Chen** is Chief Medical Officer at Health Net. He is well-versed in appointing medical professionals to create a capable medical board and thoroughly oversees their activities. 
+
 # Experimentation and Priorities
-> The experiments are directly related to your OKRs with measurables you specified for your company. 
-> So suppose you had an OKR w/ measurable that says you have user acceptance rate of 90% 
-> A potential experiment would be
-> The generation of a usability study where 300 users of your product with a distribution over your customer demographics of (*****) and present the following questions
-> 1) on a ranking of 1-10(1 worst to 10 the best) how do you rate this product/ service overall
-> 2) would you recommend this product to others - yes / no
-> 3) please rank the X feature of the product/service (1 worst to 10 the best) 
-> AND SO On (this is not a completed example so teams do not simply copy and paste --you need to investigate viable OKR experiments and design your own!!!)
-> Then will analyze data for user acceptance rate based on questionnaire answers
-> Another experiment might involve experts observing users using the product/service and ranking use.  Specifically evaluate (BUT GIVE detailed example):
->  1) Determine whether testers can complete tasks successfully and independently.
->  2) Assess their performance and mental state as they try to complete tasks, to see how well your design works. 
->  3) See how much users enjoy using it. 
->  4) Identify problems and their severity.
->  
-> From https://www.interaction-design.org/literature/topics/usability-testing
-> Hopefully the above gives you some idea about experimentation for OKRs.  For each kind of OKR measurable I suggest you do research and search the web for ideas on how to create experiments for them
+> Our group decided to ask people who already take in-person appointments to talk about their experience with our VirtuaMed system. We will compare their experience with walk-ins versus our own virtual meetings. Then we will take the information to stabilize what we excel in and work on the areas where we are weaker. Our survey will have the following questions:
+1. How satisfied do you find yourself to be with the VirtuaMed experience?
+2. Was the process of scheduling your doctor’s appointment straightforward? Was anything confusing?
+3. On a scale of 1-5, how would you rate the ease of navigating and using our website? 1 being difficult and 5 being fairly easy to understand.
+4. When selecting a medical specialist to make an appointment with, were the options provided able to meet your needs?
+5. Were you able to make an appointment at a time that was convenient for you? Were enough options given?
+6. Were there any technological issues you faced when trying to use VirtuaMed?
+7. On a scale of 1-5, how would you rate the clarity and usefulness of the information provided by the medical doctor you had your appointment with? 1 being not useful, 5 being very helpful.
+8. Did you receive a notification of reminder about your appointment? 
+9. Did you encounter any issues when paying for the service? 
+10. Would you recommend VirtuaMed’s services to others? Why or why not?
+11. Is there any function that you feel we could further improve on? Or is there a feature that you would like to see?
+12. Any further comments?
+
 
 ## Priorities (Experiment/Hypothesis)
 * which experiment/hypothesis you will test first
