@@ -51,11 +51,11 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 
 ## Core Items
 ### 1. User-friendly and accessibility.
-Provide a user-friendly UI/UX to enable all user to get the healthcare they need. Additionally, providing accessibility options, such as: voice to text, colorblindness, etc.
+Provide a user-friendly UI/UX to enable all user to get the healthcare they need. Our experience must be accessible to users from diverse backgrounds and literacy. Additionally, providing accessibility options, such as: voice to text, colorblindness, etc. This accessibility will be our major marketing point.
 ### 2. Data Privacy.
-Secure and encrypt user data with modern encryption methods.
+Secure and encrypt user data with modern encryption methods. Data Privacy is important to prevent scandals and litigation. A company is only as reliable and trustworthy as their security.
 ### 3. Customer feedback for improvement.
-Implementing surveys, seek to improve our services and tailor to our clientele.
+Implementing surveys, seek to improve our services and tailor to our clientele. A tailored experience versus a general application will help improve quality of life for providers and users.
 
 ## Board Members
 ### Lisa Arellanes
