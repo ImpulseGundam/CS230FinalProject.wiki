@@ -28,6 +28,11 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 
 "Bringing Care Closer, Wherever you are"
 
+# OKRS:
+1. Provide dependable remote healthcare, increasing in-person visits and patient confidentiality.
+2.Frequent users of the service resulting in increased network activity and registered users.
+3. Affordable or comparable healthcare to other providers and wider acceptance of insurances.
+
 # Cultural Policy
 ## Core Values
 >	VirtuaMed wants to be perceived as a dependable method to receive professional medical consultation. Our core values lie within how we can provide the best virtual services to our medical patients. One of the main parts of having this be possible is by providing quality consultation done by our medical experts. Quality is something that we will hold in high regard for both the staff and work produced. We also want to be able to provide our services at a reasonable cost, meaning it would typically be lower in cost than most medical practices the general public are familiar with. As much as our team would like for the services to be completely free, there are a lot of financial aspects that must be considered. With our main system being digital, we also want to provide our services at the convenience of our patients. This is a value that we hold in high regard because the inconveniences of in-person appointments is what we want to be able to solve with our virtual system. 
@@ -70,8 +75,7 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 11. Is there any function that you feel we could further improve on? Or is there a feature that you would like to see?
 12. Any further comments?
 
+This survey will text OKRs 1 and 3. OKR 2 can be evaluated via database audit.
 
-## Priorities (Experiment/Hypothesis)
-* which experiment/hypothesis you will test first
 # YouTube video
 * post URL here
