@@ -49,25 +49,25 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 
 # Ethics Policy
 
-# Core Items
-## 1. User-friendly and accessibility.
+## Core Items
+### 1. User-friendly and accessibility.
 Provide a user-friendly UI/UX to enable all user to get the healthcare they need. Additionally, providing accessibility options, such as: voice to text, colorblindness, etc.
-## 2. Data Privacy.
+### 2. Data Privacy.
 Secure and encrypt user data with modern encryption methods.
-## 3. Customer feedback for improvement.
+### 3. Customer feedback for improvement.
 Implementing surveys, seek to improve our services and tailor to our clientele.
 
-# Board Members
-## Lisa Arellanes
+## Board Members
+### Lisa Arellanes
 > **Lisa Arellanes** is the Vice President in the National Clinical Services Group at Kaiser Permanente. Her role is developing telehealth capabilities and strategy. She would be an asset to the Board, as she has prior experience developing telehealth strategies.
 
-## Diane Comer
+### Diane Comer
 > **Diane Comer** is the Chief Information and Technology Officer at Kaiser Permanente. She has experience implementing technology and business solutions, therefore can help the Board hit the ground running. Most importantly, provide insightful ethics perspectives.
 
-## Renee Kinman, M.D., Ph.D
+### Renee Kinman, M.D., Ph.D
 > **Renee Kinman** is board certified in Pediatrics and Pediatric Endocrinology. She has a history of grassroot efforts and community outreach, providing the insight of the customers perspective.
 
-## Alex Chen
+### Alex Chen
 > **Alex Chen** is Chief Medical Officer at Health Net. He is well-versed in appointing medical professionals to create a capable medical board and thoroughly oversees their activities. 
 
 # Experimentation and Priorities
