@@ -47,9 +47,15 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 * Camaraderie
 * Enjoyment
 
-### Ethics Policy
+# Ethics Policy
 
 # Core Items
+## 1. User-friendly and accessibility.
+Provide a user-friendly UI/UX to enable all user to get the healthcare they need. Additionally, providing accessibility options, such as: voice to text, colorblindness, etc.
+## 2. Data Privacy.
+Secure and encrypt user data with modern encryption methods.
+## 3. Customer feedback for improvement.
+Implementing surveys, seek to improve our services and tailor to our clientele.
 
 # Board Members
 ## Lisa Arellanes
