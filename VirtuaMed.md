@@ -75,7 +75,7 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 11. Is there any function that you feel we could further improve on? Or is there a feature that you would like to see?
 12. Any further comments?
 
-This survey will text OKRs 1 and 3. OKR 2 can be evaluated via database audit.
+This survey will test OKRs 1 and 3. OKR 2 can be evaluated via database audit.
 
 # YouTube video
 * post URL here
