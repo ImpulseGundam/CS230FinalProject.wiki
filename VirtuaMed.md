@@ -28,7 +28,7 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 
 "Bringing Care Closer, Wherever you are"
 
-# OKRS:
+### OKRS:
 1. Provide dependable remote healthcare, increasing in-person visits and patient confidentiality.
 2. Frequent users of the service resulting in increased network activity and registered users.
 3. Affordable or comparable healthcare to other providers and wider acceptance of insurances.
