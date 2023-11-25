@@ -53,7 +53,7 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 ### 1. User-friendly and accessibility.
 Design a user-friendly UI/UX to enable all user to get the healthcare they need. Our experience must be accessible to diverse backgrounds of users and literacy. Intuitive UI/UX for user with less technical and electronic literacy. Additionally, providing accessibility options, such as: voice to text, colorblindness, etc. for disabilities. This accessibility will be our major marketing point.
 ### 2. Data Privacy.
-Secure and encrypt user data with modern encryption methods. Moreover, not sell or mismanage user data. Data Privacy is important to prevent scandals and litigation. A company is only as reliable and trustworthy as their security.
+Secure and encrypt user data with modern encryption methods and providing options for multi-factor authentication. Moreover, not sell or mismanage user data, such as companies selling user data. Data Privacy is important to prevent scandals and litigation. A company is only as reliable and trustworthy as their security.
 ### 3. Customer feedback for improvement.
 Implementing surveys, seek to improve our services and tailor to our clientele. A tailored experience versus a general application will help improve quality of life for providers and users. Without this, we cannot standout from other companies. Also as a startup, this will accelerate development.
 
