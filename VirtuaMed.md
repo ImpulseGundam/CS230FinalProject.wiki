@@ -51,12 +51,11 @@ Case study of Teladoc Health, which is one of the leading telehealth companies. 
 
 ## Core Items
 ### 1. User-friendly and accessibility.
-Design a user-friendly UI/UX to enable all user to get the healthcare they need. Our experience must be accessible to diverse backgrounds of users and literacy. Intuitive UI/UX for user with less technical and electronic literacy. Additionally, providing accessibility options, such as: voice to text, colorblindness, etc. for disabilities. This accessibility will be our major marketing point.
+Design a user-friendly UI/UX to enable all user to get the healthcare they need. Our experience must be accessible to diverse backgrounds of users and literacy. Intuitive UI/UX for user with less technical and electronic literacy. Additionally, we provide accessibility options like voice-to-text, colorblindness considerations, etc., ensuring inclusivity. This accessibility is a key marketing point, showcasing our commitment to healthcare for everyone.
 ### 2. Data Privacy.
-Secure and encrypt user data with modern encryption methods and providing options for multi-factor authentication. Moreover, not sell or mismanage user data, such as companies selling user data. Data Privacy is important to prevent scandals and litigation. A company is only as reliable and trustworthy as their security.
+Secure and encrypt user data with modern encryption methods and providing options for multi-factor authentication. We prioritize safeguarding your data, refraining from selling or mishandling it. Acknowledging the vital role of data privacy in averting scandals and litigation, we ensure a secure environment for your information. A company's reliability and trustworthiness are solely as strong as the security measures it has in place.
 ### 3. Customer feedback for improvement.
-Implementing surveys, seek to improve our services and tailor to our clientele. A tailored experience versus a general application will help improve quality of life for providers and users. Without this, we cannot standout from other companies. Also as a startup, this will accelerate research and development.
-
+Implementing surveys, seek to improve our services and tailor to our clientele. A tailored experience versus a general application will help improve quality of life for providers and users. Without this strategy, we cannot stand out from other companies. This becomes pivotal as a startup, where it plays a vital role in accelerating our research and development initiatives for success.
 ## Board Members
 ### Lisa Arellanes
 > **Lisa Arellanes** is the Vice President of the National Clinical Services Group at Kaiser Permanente. Her role is developing telehealth capabilities and strategy. She would be an asset to the Board, as she has prior experience developing telehealth strategies. Her role will provide the expertise to develop our telehealth approach and process.
@@ -65,10 +64,10 @@ Implementing surveys, seek to improve our services and tailor to our clientele. 
 > **Diane Comer** is the Chief Information and Technology Officer at Kaiser Permanente. She has experience implementing technology and business solutions, therefore can help the Board hit the ground running. Most importantly, provide insightful ethics perspectives with more than 14 years experience with Kaiser Permanente. Diane has experience digitizing records and maintaining data records. Most importantly, her vast experience in IT will provide the backbone and wisdom to maintain our systems and processes.
 
 ### Renee Kinman, M.D., Ph.D
-> **Renee Kinman** is board-certified in Pediatrics and Pediatric Endocrinology, working as a clinical professor at UC San Francisco. She has a history of grassroot efforts and community outreach, providing the insight of the customers perspective. Her main expertise and knowledge, is her collaboration and pediatrics expertise. This will provide the foundation for our community outreach for childen and youth, providing us avenues and guidance to find users.
+> **Renee Kinman** is board-certified in Pediatrics and Pediatric Endocrinology, working as a clinical professor at UC San Francisco. She has a history of grassroot efforts and community outreach, providing the insight of the customers perspective. Her main expertise and knowledge, is her collaboration and pediatrics expertise. This will provide the foundation for our community outreach for children and youth, providing us avenues and guidance to find users.
 
 ### Alex Chen
-> **Alex Chen** is a Chief Medical Officer at Health Net. He is a well-versed physician, in appointing medical professionals to create a capable medical board and thoroughly oversees their activities. Alex provides the experience of healthcare quality assessment, as his major area of research is healthcare access and quality.
+> **Alex Chen** is the Chief Medical Officer at Health Net, who brings a wealth of experience in healthcare quality assessment. His role in appointing medical professionals and overseeing their activities ensures the capability of our medical board. Alex's research focus on healthcare access and quality is a crucial asset, aligning with our commitment to providing high-quality healthcare services.
 
 # Experimentation and Priorities
 > Our group decided to ask people who already take in-person appointments to talk about their experience with our VirtuaMed system. We will compare their experience with walk-ins versus our own virtual meetings. Then we will take the information to stabilize what we excel in and work on the areas where we are weaker. Our survey will have the following questions:
